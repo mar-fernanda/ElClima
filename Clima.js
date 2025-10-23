@@ -17,7 +17,7 @@ window.addEventListener('load', () => {
     }, 3000);
 });
 
-// 2️⃣ Banner de cookies
+
 const botonCookies = document.querySelector('.cookies button');
 const bannerCookies = document.querySelector('.cookies');
 
@@ -37,14 +37,12 @@ const temperaturas = {
     "Constitucion": ["5 C° / 10 C°", "6 C° / 11 C°", "7 C° / 12 C°", "8 C° / 13 C°", "9 C° / 14 C°"]
 };
 
-const dias = document.querySelectorAll('.sanclem > div p:nth-child(3)'); // temperaturas
+const dias = document.querySelectorAll('.sanclem > div p:nth-child(3)'); 
 
 ciudades.forEach(ciudad => {
     ciudad.addEventListener('click', () => {
-        // Cambiar título de la ciudad
         tituloCiudad.textContent = ciudad.textContent;
 
-        // Cambiar temperaturas
         const temp = temperaturas[ciudad.textContent];
         dias.forEach((dia, index) => {
             dia.textContent = temp[index];
